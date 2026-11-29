@@ -1,26 +1,17 @@
 {
-  "updated": "2026-11-29T07:10:55.161982+00:00",
+  "updated": "2026-11-29T07:15:56.264279+00:00",
   "wave": {
     "name": "Estero Bluffs nearshore",
     "lat": 35.4492,
     "lon": -120.916,
-    "provenance": "NDBC buoy 46215 (raw offshore)",
-    "time": "2026-11-29T06:26:00+00:00",
-    "wvht_m": 1.5,
-    "wvht_ft": 4.92,
-    "dpd_s": 14.0,
-    "apd_s": 9.4,
-    "mwd_deg": 257.0,
-    "partition_measured": true,
-    "swh_m": 1.2,
-    "swh_ft": 3.94,
-    "swp_s": 14.3,
-    "swd_deg": 247.5,
-    "wwh_m": 0.9,
-    "wwh_ft": 2.95,
-    "wwp_s": 9.9,
-    "wwd_deg": 270,
-    "steepness": "SWELL"
+    "provenance": "CDIP MOP SL405 (modeled nearshore)",
+    "time": "2026-11-29T06:00:00+00:00",
+    "wvht_m": 1.25,
+    "wvht_ft": 4.11,
+    "dpd_s": 14.285714,
+    "apd_s": null,
+    "mwd_deg": 231.88596,
+    "partition_measured": false
   },
   "wind": {
     "station": "46011",
@@ -29,5 +20,24 @@
     "wspd_kt": 3.9,
     "gst_kt": 5.8,
     "wdir_deg": 180.0
+  },
+  "wave_offshore": {
+    "provenance": "NDBC buoy 46215 (raw offshore)",
+    "time": "2026-11-29T06:56:00+00:00",
+    "wvht_m": 1.4,
+    "wvht_ft": 4.59,
+    "dpd_s": 14.0,
+    "apd_s": 9.2,
+    "mwd_deg": 261.0,
+    "partition_measured": true,
+    "swh_m": 1.1,
+    "swh_ft": 3.61,
+    "swp_s": 14.3,
+    "swd_deg": 270,
+    "wwh_m": 0.8,
+    "wwh_ft": 2.62,
+    "wwp_s": 9.9,
+    "wwd_deg": 270,
+    "steepness": "SWELL"
   }
 }
