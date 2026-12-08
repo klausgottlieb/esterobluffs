@@ -1,83 +1,82 @@
 {
-  "harvested_at": "2026-11-30T19:58:54.616675-08:00",
+  "harvested_at": "2026-12-07T19:03:38.629717-08:00",
   "events": [
     {
-      "title": "Shoreline Inn Holiday Light Display",
-      "start": "2026-11-30T18:00:00-08:00",
-      "venue": "Shoreline Inn on the Beach, 1 N Ocean Ave, Cayucos",
+      "title": "Christmas in Cayucos — Tree Lighting",
+      "start": "2026-12-11T17:00:00-08:00",
+      "venue": "Corner of D Street & Ocean Avenue, Downtown Cayucos",
       "area": "cayucos",
-      "category": "festival",
-      "organizer": "Cayucos Shoreline Inn",
-      "source_url": "https://www.slocal.com/blog/post/holiday-happenings-for-everyone-in-slo-cal/",
-      "summary": "Over 25,000 lights wrap the Shoreline Inn nightly 6–11:30 PM, Nov 26–Jan 6. Free walk-up display on the oceanfront lawn.",
-      "confidence": 92
+      "category": "community",
+      "organizer": "Cayucos Chamber of Commerce / Cayucos Rotary",
+      "source_url": "https://hellomorrobay.com/event/christmas-in-cayucos-tree-lighting-2026/",
+      "summary": "Community tree lighting with live music (The White Caps), carolers, and Santa & Mrs. Claus arriving by fire engine. Free.",
+      "confidence": 97
     },
     {
-      "title": "Christmas in Cayucos – Tree Lighting",
-      "start": "2026-12-11T17:00:00-08:00",
-      "venue": "Corner of D St & Ocean Ave, Downtown Cayucos",
+      "title": "Christmas in Cayucos — Wonderland Walk",
+      "start": "2026-12-12T15:00:00-08:00",
+      "venue": "Ocean Avenue, Downtown Cayucos",
+      "area": "cayucos",
+      "category": "festival",
+      "organizer": "Cayucos Chamber of Commerce / Cayucos Rotary",
+      "source_url": "https://pasoroblesdailynews.com/cayucos-tree-lighting-and-wonderland-walk-set-for-dec-11-12/227269/",
+      "summary": "Holiday stroll along Ocean Ave: snow play area, horse-drawn carriage rides, Santa visits, kids' craft workshop, Lioness Club refreshments. Free.",
+      "confidence": 97
+    },
+    {
+      "title": "Cayucos Christmas Open House",
+      "start": "2026-12-14T17:00:00-08:00",
+      "venue": "Ocean Avenue, Downtown Cayucos",
       "area": "cayucos",
       "category": "community",
       "organizer": "Cayucos Chamber of Commerce",
-      "source_url": "https://www.cayucoschamber.com/christmas-in-cayucos",
-      "summary": "Free community tree lighting at 5 PM with The White Caps, church carolers, and Santa & Mrs. Claus arriving by fire engine.",
-      "confidence": 97
+      "source_url": "https://highway1roadtrip.com/events/cayucos-christmas-open-house/",
+      "summary": "Evening merchants open house on Ocean Ave, 5–8 PM. Shop late, enjoy holiday lights, Santa visits, carriage rides and Lioness Club refreshments.",
+      "confidence": 82
     },
     {
-      "title": "Christmas in Cayucos – Wonderland Walk",
-      "start": "2026-12-12T15:00:00-08:00",
-      "venue": "Ocean Ave, Downtown Cayucos",
+      "title": "Shoreline Inn Holiday Light Display",
+      "start": "2026-12-07T18:00:00-08:00",
+      "venue": "Shoreline Inn on the Beach, 1 N Ocean Ave, Cayucos",
+      "area": "cayucos",
+      "category": "community",
+      "organizer": "Shoreline Inn",
+      "source_url": "https://www.slocal.com/blog/post/holiday-happenings-for-everyone-in-slo-cal/",
+      "summary": "Over 25,000 lights illuminate the Shoreline Inn nightly 6–11:30 PM through Jan 6, 2027. Free drive/walk-by display.",
+      "confidence": 93
+    },
+    {
+      "title": "Cayucos Rotary Beach Clean-Up",
+      "start": "2027-01-09T10:00:00-08:00",
+      "venue": "Cayucos Pier",
+      "area": "cayucos",
+      "category": "community",
+      "organizer": "Rotary Club of Cayucos",
+      "source_url": "https://rotarydistrict5240.org/clubinfo/cayucosrotary",
+      "summary": "Monthly Rotary-led beach and pier cleanup at the Cayucos Pier, 10–11 AM. All welcome.",
+      "confidence": 88
+    },
+    {
+      "title": "EcoSLO King Tides Cleanup — Cayucos Pier",
+      "start": "2027-01-23T09:00:00-08:00",
+      "venue": "Cayucos Pier, 190 Ocean Front Ave, Cayucos",
+      "area": "cayucos",
+      "category": "community",
+      "organizer": "EcoSLO",
+      "source_url": "https://www.ecoslo.com/events",
+      "summary": "EcoSLO-led shoreline cleanup timed to January king tides, 9–11 AM at the Cayucos Pier. Gloves and grabbers provided; closed-toe shoes required.",
+      "confidence": 90
+    },
+    {
+      "title": "Cayucos Sea Glass Festival",
+      "start": "2027-03-13T00:00:00-08:00",
+      "venue": "Downtown Cayucos / Veterans Hall, 10 Cayucos Dr",
       "area": "cayucos",
       "category": "festival",
       "organizer": "Cayucos Chamber of Commerce",
-      "source_url": "https://www.cayucoschamber.com/christmas-in-cayucos",
-      "summary": "Free holiday stroll along Ocean Ave with Santa visits, snow play area, horse-drawn carriage rides, kids crafts & merchants open house.",
-      "confidence": 97
-    },
-    {
-      "title": "Cayucos Library Chair Yoga",
-      "recurrence": "weekly",
-      "window": "Every Tuesday, 11:00 AM to 12:00 PM, ongoing",
-      "chip_top": "Tue",
-      "chip_bottom": "11am",
-      "season_end": "2027-06-30",
-      "venue": "Cayucos Library Patio, 310 B St, Cayucos",
-      "area": "cayucos",
-      "category": "library",
-      "organizer": "San Luis Obispo County Library – Cayucos Branch",
-      "source_url": "https://sanluisobispo.librarycalendar.com/events/list",
-      "summary": "Gentle mindful-mobility chair yoga for adults on the library patio, led by instructor Helen Trevelyan. Free, no registration needed.",
-      "confidence": 88
-    },
-    {
-      "title": "Cayucos Library Storytime",
-      "recurrence": "weekly",
-      "window": "Every Wednesday, 10:30 AM to 11:00 AM, ongoing",
-      "chip_top": "Wed",
-      "chip_bottom": "10:30am",
-      "season_end": "2027-06-30",
-      "venue": "Cayucos Library Meeting Room, 310 B St, Cayucos",
-      "area": "cayucos",
-      "category": "library",
-      "organizer": "San Luis Obispo County Library – Cayucos Branch",
-      "source_url": "https://sanluisobispo.librarycalendar.com/events/list",
-      "summary": "Weekly storytime for babies, toddlers & preschoolers at the Cayucos Library meeting room. Free, all ages welcome.",
-      "confidence": 88
-    },
-    {
-      "title": "Booked for Lunch – Cayucos Library Book Club",
-      "recurrence": "monthly",
-      "window": "2nd Friday of every month, 12:00 PM to 1:00 PM",
-      "chip_top": "2nd Fri",
-      "chip_bottom": "Noon",
-      "season_end": "2027-06-30",
-      "venue": "Cayucos Library Meeting Room, 310 B St, Cayucos",
-      "area": "cayucos",
-      "category": "library",
-      "organizer": "San Luis Obispo County Library – Cayucos Branch",
-      "source_url": "https://sanluisobispo.librarycalendar.com/event/san-luis-obispo-library-book-disussion-group-25838",
-      "summary": "Adult book club meets the 2nd Friday of each month at noon. December topic: share your favorite reads of the year.",
-      "confidence": 78
+      "source_url": "https://www.cayucoschamber.com/calendar",
+      "summary": "Annual sea glass celebration returns in 2027 after a hiatus: vendors, handmade jewelry, live music, local food. Weekend of Mar 13–14. Dates not fully confirmed.",
+      "confidence": 58
     }
   ]
 }

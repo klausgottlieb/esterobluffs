@@ -1,5 +1,5 @@
 {
-  "harvested_at": "2026-11-30T19:58:57.628993-08:00",
+  "harvested_at": "2026-12-07T19:03:41.437479-08:00",
   "events": [
     {
       "title": "Cayucos Library Storytime",
@@ -7,26 +7,26 @@
       "window": "Every Wednesday, 10:30am at the Cayucos library",
       "chip_top": "Wed",
       "chip_bottom": "10:30am",
-      "season_end": "2027-02-10",
+      "season_end": "2027-02-17",
       "venue": "Cayucos Library Meeting Room at Cayucos Library",
       "area": "cayucos",
       "town": null,
       "category": "library",
       "organizer": "SLO County Library, Cayucos Branch",
       "summary": "Recurring family program at the Cayucos library branch.",
-      "source_url": "https://sanluisobispo.librarycalendar.com/event/cayucos-library-storytime-33851",
+      "source_url": "https://sanluisobispo.librarycalendar.com/event/cayucos-library-storytime-33852",
       "confidence": 95
     },
     {
-      "title": "Holiday Express - Crafting Party!",
-      "start": "2026-12-03T00:00:00-08:00",
-      "venue": "Cambria Library",
+      "title": "Noon Year's Eve Party",
+      "start": "2026-12-31T11:30:00-08:00",
+      "venue": "Morro Bay Library Program Room at Morro Bay Library",
       "area": "nearby",
-      "town": "Cambria",
+      "town": "Morro Bay",
       "category": "library",
-      "organizer": "SLO County Library, Cambria Branch",
-      "summary": "Family event at the Cambria library branch.",
-      "source_url": "https://sanluisobispo.librarycalendar.com/event/copy-holiday-crafts-arte-navideno-33489",
+      "organizer": "SLO County Library, Morro Bay Branch",
+      "summary": "Family event at the Morro Bay library branch.",
+      "source_url": "https://sanluisobispo.librarycalendar.com/event/noon-years-eve-party-36247",
       "confidence": 90
     }
   ]
