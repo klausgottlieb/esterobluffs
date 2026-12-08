@@ -1,251 +1,160 @@
 {
-  "updated": "2026-12-08T07:43:34.635096+00:00",
+  "updated": "2026-12-08T20:28:38.301738+00:00",
   "source": "NWS api.weather.gov",
   "office": "LOX",
   "hours": [
     {
-      "t": "2026-12-07T23:00:00-08:00",
-      "sky": 5,
-      "pop": 0,
-      "tempF": 48,
-      "short": "Clear"
-    },
-    {
-      "t": "2026-12-08T00:00:00-08:00",
-      "sky": 5,
-      "pop": 0,
-      "tempF": 48,
-      "short": "Clear"
-    },
-    {
-      "t": "2026-12-08T01:00:00-08:00",
-      "sky": 5,
-      "pop": 0,
-      "tempF": 48,
-      "short": "Clear"
-    },
-    {
-      "t": "2026-12-08T02:00:00-08:00",
-      "sky": 5,
-      "pop": 0,
-      "tempF": 47,
-      "short": "Clear"
-    },
-    {
-      "t": "2026-12-08T03:00:00-08:00",
-      "sky": 5,
-      "pop": 0,
-      "tempF": 47,
-      "short": "Clear"
-    },
-    {
-      "t": "2026-12-08T04:00:00-08:00",
-      "sky": 5,
-      "pop": 0,
-      "tempF": 48,
-      "short": "Clear"
-    },
-    {
-      "t": "2026-12-08T05:00:00-08:00",
-      "sky": 5,
-      "pop": 0,
-      "tempF": 46,
-      "short": "Clear"
-    },
-    {
-      "t": "2026-12-08T06:00:00-08:00",
-      "sky": 5,
-      "pop": 0,
-      "tempF": 46,
-      "short": "Sunny"
-    },
-    {
-      "t": "2026-12-08T07:00:00-08:00",
-      "sky": 5,
-      "pop": 0,
-      "tempF": 46,
-      "short": "Sunny"
-    },
-    {
-      "t": "2026-12-08T08:00:00-08:00",
-      "sky": 5,
-      "pop": 0,
-      "tempF": 48,
-      "short": "Sunny"
-    },
-    {
-      "t": "2026-12-08T09:00:00-08:00",
-      "sky": 5,
-      "pop": 0,
-      "tempF": 52,
-      "short": "Sunny"
-    },
-    {
-      "t": "2026-12-08T10:00:00-08:00",
-      "sky": 2,
-      "pop": 0,
-      "tempF": 56,
-      "short": "Sunny"
-    },
-    {
-      "t": "2026-12-08T11:00:00-08:00",
-      "sky": 2,
-      "pop": 0,
-      "tempF": 58,
-      "short": "Sunny"
-    },
-    {
       "t": "2026-12-08T12:00:00-08:00",
       "sky": 2,
       "pop": 0,
-      "tempF": 61,
+      "tempF": 60,
       "short": "Sunny"
     },
     {
       "t": "2026-12-08T13:00:00-08:00",
       "sky": 2,
       "pop": 0,
-      "tempF": 64,
+      "tempF": 62,
       "short": "Sunny"
     },
     {
       "t": "2026-12-08T14:00:00-08:00",
       "sky": 2,
       "pop": 0,
-      "tempF": 65,
+      "tempF": 62,
       "short": "Sunny"
     },
     {
       "t": "2026-12-08T15:00:00-08:00",
       "sky": 2,
       "pop": 0,
-      "tempF": 64,
+      "tempF": 62,
       "short": "Sunny"
     },
     {
       "t": "2026-12-08T16:00:00-08:00",
-      "sky": 5,
+      "sky": 3,
       "pop": 0,
-      "tempF": 64,
+      "tempF": 62,
       "short": "Sunny"
     },
     {
       "t": "2026-12-08T17:00:00-08:00",
-      "sky": 5,
+      "sky": 3,
       "pop": 0,
-      "tempF": 61,
+      "tempF": 58,
       "short": "Sunny"
     },
     {
       "t": "2026-12-08T18:00:00-08:00",
-      "sky": 5,
+      "sky": 3,
       "pop": 0,
-      "tempF": 58,
+      "tempF": 54,
       "short": "Clear"
     },
     {
       "t": "2026-12-08T19:00:00-08:00",
-      "sky": 5,
+      "sky": 3,
       "pop": 0,
-      "tempF": 55,
+      "tempF": 52,
       "short": "Clear"
     },
     {
       "t": "2026-12-08T20:00:00-08:00",
-      "sky": 5,
+      "sky": 3,
       "pop": 0,
-      "tempF": 53,
+      "tempF": 52,
       "short": "Clear"
     },
     {
       "t": "2026-12-08T21:00:00-08:00",
-      "sky": 5,
+      "sky": 3,
       "pop": 0,
-      "tempF": 52,
+      "tempF": 51,
       "short": "Clear"
     },
     {
       "t": "2026-12-08T22:00:00-08:00",
-      "sky": 8,
+      "sky": 5,
       "pop": 0,
-      "tempF": 52,
-      "short": "Mostly Clear"
+      "tempF": 50,
+      "short": "Clear"
     },
     {
       "t": "2026-12-08T23:00:00-08:00",
-      "sky": 8,
+      "sky": 5,
       "pop": 0,
       "tempF": 50,
-      "short": "Mostly Clear"
+      "short": "Clear"
     },
     {
       "t": "2026-12-09T00:00:00-08:00",
-      "sky": 8,
+      "sky": 5,
       "pop": 0,
       "tempF": 50,
-      "short": "Mostly Clear"
+      "short": "Clear"
     },
     {
       "t": "2026-12-09T01:00:00-08:00",
-      "sky": 8,
+      "sky": 5,
       "pop": 0,
-      "tempF": 50,
-      "short": "Mostly Clear"
+      "tempF": 51,
+      "short": "Clear"
     },
     {
       "t": "2026-12-09T02:00:00-08:00",
-      "sky": 8,
+      "sky": 5,
       "pop": 0,
-      "tempF": 50,
-      "short": "Mostly Clear"
+      "tempF": 51,
+      "short": "Clear"
     },
     {
       "t": "2026-12-09T03:00:00-08:00",
-      "sky": 8,
+      "sky": 5,
       "pop": 0,
-      "tempF": 50,
-      "short": "Mostly Clear"
+      "tempF": 51,
+      "short": "Clear"
     },
     {
       "t": "2026-12-09T04:00:00-08:00",
-      "sky": 4,
+      "sky": 5,
       "pop": 0,
-      "tempF": 50,
+      "tempF": 51,
       "short": "Clear"
     },
     {
       "t": "2026-12-09T05:00:00-08:00",
-      "sky": 4,
+      "sky": 5,
       "pop": 0,
-      "tempF": 49,
+      "tempF": 50,
       "short": "Clear"
     },
     {
       "t": "2026-12-09T06:00:00-08:00",
-      "sky": 4,
-      "pop": 0,
-      "tempF": 50,
-      "short": "Sunny"
-    },
-    {
-      "t": "2026-12-09T07:00:00-08:00",
-      "sky": 4,
-      "pop": 0,
-      "tempF": 50,
-      "short": "Sunny"
-    },
-    {
-      "t": "2026-12-09T08:00:00-08:00",
-      "sky": 4,
+      "sky": 5,
       "pop": 0,
       "tempF": 51,
       "short": "Sunny"
     },
     {
-      "t": "2026-12-09T09:00:00-08:00",
-      "sky": 4,
+      "t": "2026-12-09T07:00:00-08:00",
+      "sky": 5,
       "pop": 0,
-      "tempF": 56,
+      "tempF": 51,
+      "short": "Sunny"
+    },
+    {
+      "t": "2026-12-09T08:00:00-08:00",
+      "sky": 5,
+      "pop": 0,
+      "tempF": 52,
+      "short": "Sunny"
+    },
+    {
+      "t": "2026-12-09T09:00:00-08:00",
+      "sky": 5,
+      "pop": 0,
+      "tempF": 57,
       "short": "Sunny"
     },
     {
@@ -259,21 +168,21 @@
       "t": "2026-12-09T11:00:00-08:00",
       "sky": 2,
       "pop": 0,
-      "tempF": 62,
+      "tempF": 63,
       "short": "Sunny"
     },
     {
       "t": "2026-12-09T12:00:00-08:00",
       "sky": 2,
       "pop": 0,
-      "tempF": 66,
+      "tempF": 65,
       "short": "Sunny"
     },
     {
       "t": "2026-12-09T13:00:00-08:00",
       "sky": 2,
       "pop": 0,
-      "tempF": 68,
+      "tempF": 67,
       "short": "Sunny"
     },
     {
@@ -287,126 +196,126 @@
       "t": "2026-12-09T15:00:00-08:00",
       "sky": 2,
       "pop": 0,
-      "tempF": 69,
+      "tempF": 68,
       "short": "Sunny"
     },
     {
       "t": "2026-12-09T16:00:00-08:00",
-      "sky": 4,
+      "sky": 5,
       "pop": 0,
-      "tempF": 67,
+      "tempF": 68,
       "short": "Sunny"
     },
     {
       "t": "2026-12-09T17:00:00-08:00",
-      "sky": 4,
+      "sky": 5,
       "pop": 0,
       "tempF": 64,
       "short": "Sunny"
     },
     {
       "t": "2026-12-09T18:00:00-08:00",
-      "sky": 4,
+      "sky": 5,
       "pop": 0,
-      "tempF": 60,
+      "tempF": 61,
       "short": "Clear"
     },
     {
       "t": "2026-12-09T19:00:00-08:00",
-      "sky": 4,
+      "sky": 5,
+      "pop": 0,
+      "tempF": 59,
+      "short": "Clear"
+    },
+    {
+      "t": "2026-12-09T20:00:00-08:00",
+      "sky": 5,
       "pop": 0,
       "tempF": 56,
       "short": "Clear"
     },
     {
-      "t": "2026-12-09T20:00:00-08:00",
-      "sky": 4,
-      "pop": 0,
-      "tempF": 55,
-      "short": "Clear"
-    },
-    {
       "t": "2026-12-09T21:00:00-08:00",
-      "sky": 4,
+      "sky": 5,
       "pop": 0,
       "tempF": 55,
       "short": "Clear"
     },
     {
       "t": "2026-12-09T22:00:00-08:00",
-      "sky": 5,
+      "sky": 7,
       "pop": 0,
       "tempF": 55,
-      "short": "Clear"
+      "short": "Mostly Clear"
     },
     {
       "t": "2026-12-09T23:00:00-08:00",
-      "sky": 5,
+      "sky": 7,
       "pop": 0,
       "tempF": 55,
-      "short": "Clear"
+      "short": "Mostly Clear"
     },
     {
       "t": "2026-12-10T00:00:00-08:00",
-      "sky": 5,
+      "sky": 7,
       "pop": 0,
       "tempF": 54,
-      "short": "Clear"
+      "short": "Mostly Clear"
     },
     {
       "t": "2026-12-10T01:00:00-08:00",
-      "sky": 5,
+      "sky": 7,
       "pop": 0,
       "tempF": 54,
-      "short": "Clear"
+      "short": "Mostly Clear"
     },
     {
       "t": "2026-12-10T02:00:00-08:00",
-      "sky": 5,
+      "sky": 7,
       "pop": 0,
-      "tempF": 53,
-      "short": "Clear"
+      "tempF": 54,
+      "short": "Mostly Clear"
     },
     {
       "t": "2026-12-10T03:00:00-08:00",
-      "sky": 5,
+      "sky": 7,
       "pop": 0,
-      "tempF": 53,
-      "short": "Clear"
+      "tempF": 54,
+      "short": "Mostly Clear"
     },
     {
       "t": "2026-12-10T04:00:00-08:00",
       "sky": 5,
       "pop": 0,
-      "tempF": 52,
+      "tempF": 54,
       "short": "Clear"
     },
     {
       "t": "2026-12-10T05:00:00-08:00",
       "sky": 5,
       "pop": 0,
-      "tempF": 51,
+      "tempF": 53,
       "short": "Clear"
     },
     {
       "t": "2026-12-10T06:00:00-08:00",
       "sky": 5,
       "pop": 0,
-      "tempF": 51,
+      "tempF": 53,
       "short": "Sunny"
     },
     {
       "t": "2026-12-10T07:00:00-08:00",
       "sky": 5,
       "pop": 0,
-      "tempF": 51,
+      "tempF": 53,
       "short": "Sunny"
     },
     {
       "t": "2026-12-10T08:00:00-08:00",
       "sky": 5,
       "pop": 0,
-      "tempF": 55,
+      "tempF": 56,
       "short": "Sunny"
     },
     {
@@ -422,6 +331,97 @@
       "pop": 0,
       "tempF": 63,
       "short": "Sunny"
+    },
+    {
+      "t": "2026-12-10T11:00:00-08:00",
+      "sky": 0,
+      "pop": 0,
+      "tempF": 66,
+      "short": "Sunny"
+    },
+    {
+      "t": "2026-12-10T12:00:00-08:00",
+      "sky": 0,
+      "pop": 0,
+      "tempF": 68,
+      "short": "Sunny"
+    },
+    {
+      "t": "2026-12-10T13:00:00-08:00",
+      "sky": 0,
+      "pop": 0,
+      "tempF": 69,
+      "short": "Sunny"
+    },
+    {
+      "t": "2026-12-10T14:00:00-08:00",
+      "sky": 0,
+      "pop": 0,
+      "tempF": 69,
+      "short": "Sunny"
+    },
+    {
+      "t": "2026-12-10T15:00:00-08:00",
+      "sky": 0,
+      "pop": 0,
+      "tempF": 68,
+      "short": "Sunny"
+    },
+    {
+      "t": "2026-12-10T16:00:00-08:00",
+      "sky": 6,
+      "pop": 0,
+      "tempF": 66,
+      "short": "Sunny"
+    },
+    {
+      "t": "2026-12-10T17:00:00-08:00",
+      "sky": 6,
+      "pop": 0,
+      "tempF": 63,
+      "short": "Sunny"
+    },
+    {
+      "t": "2026-12-10T18:00:00-08:00",
+      "sky": 6,
+      "pop": 0,
+      "tempF": 61,
+      "short": "Mostly Clear"
+    },
+    {
+      "t": "2026-12-10T19:00:00-08:00",
+      "sky": 6,
+      "pop": 0,
+      "tempF": 58,
+      "short": "Mostly Clear"
+    },
+    {
+      "t": "2026-12-10T20:00:00-08:00",
+      "sky": 6,
+      "pop": 0,
+      "tempF": 57,
+      "short": "Mostly Clear"
+    },
+    {
+      "t": "2026-12-10T21:00:00-08:00",
+      "sky": 6,
+      "pop": 0,
+      "tempF": 56,
+      "short": "Mostly Clear"
+    },
+    {
+      "t": "2026-12-10T22:00:00-08:00",
+      "sky": 10,
+      "pop": 0,
+      "tempF": 55,
+      "short": "Mostly Clear"
+    },
+    {
+      "t": "2026-12-10T23:00:00-08:00",
+      "sky": 10,
+      "pop": 0,
+      "tempF": 54,
+      "short": "Mostly Clear"
     }
   ]
 }
