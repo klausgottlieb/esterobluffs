@@ -1,16 +1,16 @@
 {
-  "updated": "2026-12-09T02:05:17.978208+00:00",
+  "updated": "2026-12-09T02:10:17.210393+00:00",
   "wave": {
     "name": "Estero Bluffs nearshore",
     "lat": 35.4492,
     "lon": -120.916,
     "provenance": "CDIP MOP SL405 (modeled nearshore)",
-    "time": "2026-12-09T00:00:00+00:00",
-    "wvht_m": 1.72,
-    "wvht_ft": 5.66,
-    "dpd_s": 14.285714,
+    "time": "2026-12-09T01:00:00+00:00",
+    "wvht_m": 1.65,
+    "wvht_ft": 5.42,
+    "dpd_s": 13.333333,
     "apd_s": null,
-    "mwd_deg": 234.95885,
+    "mwd_deg": 236.33966,
     "partition_measured": false
   },
   "wind": {
