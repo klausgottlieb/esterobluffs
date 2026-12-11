@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T08:00:19.165654+00:00",
+  "updated": "2026-12-11T08:05:18.922928+00:00",
   "wave": {
     "name": "Estero Bluffs nearshore",
     "lat": 35.4492,
@@ -16,9 +16,9 @@
   "wind": {
     "station": "46011",
     "name": "Santa Maria, CA (open ocean)",
-    "time": "2026-12-11T07:10:00+00:00",
+    "time": "2026-12-11T07:40:00+00:00",
     "wspd_kt": 19.4,
-    "gst_kt": 25.3,
+    "gst_kt": 23.3,
     "wdir_deg": 330.0
   },
   "wave_offshore": {
