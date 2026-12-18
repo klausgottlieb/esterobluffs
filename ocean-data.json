@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T19:10:56.575584+00:00",
+  "updated": "2026-12-18T19:15:56.959939+00:00",
   "wave": {
     "name": "Estero Bluffs nearshore",
     "lat": 35.4492,
@@ -30,12 +30,12 @@
     "apd_s": 10.3,
     "mwd_deg": 258.0,
     "partition_measured": true,
-    "swh_m": 2.0,
-    "swh_ft": 6.56,
+    "swh_m": 2.5,
+    "swh_ft": 8.2,
     "swp_s": 16.7,
     "swd_deg": 247.5,
-    "wwh_m": 1.3,
-    "wwh_ft": 4.27,
+    "wwh_m": 1.4,
+    "wwh_ft": 4.59,
     "wwp_s": 7.7,
     "wwd_deg": 292.5,
     "steepness": "SWELL"
