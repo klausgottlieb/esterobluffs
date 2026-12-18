@@ -1,36 +1,8 @@
 {
-  "updated": "2026-12-18T18:55:49.878240+00:00",
+  "updated": "2026-12-18T22:48:45.287578+00:00",
   "source": "NWS api.weather.gov",
   "office": "LOX",
   "hours": [
-    {
-      "t": "2026-12-18T10:00:00-08:00",
-      "sky": 2,
-      "pop": 0,
-      "tempF": 59,
-      "short": "Sunny"
-    },
-    {
-      "t": "2026-12-18T11:00:00-08:00",
-      "sky": 2,
-      "pop": 0,
-      "tempF": 62,
-      "short": "Sunny"
-    },
-    {
-      "t": "2026-12-18T12:00:00-08:00",
-      "sky": 2,
-      "pop": 0,
-      "tempF": 66,
-      "short": "Sunny"
-    },
-    {
-      "t": "2026-12-18T13:00:00-08:00",
-      "sky": 2,
-      "pop": 0,
-      "tempF": 68,
-      "short": "Sunny"
-    },
     {
       "t": "2026-12-18T14:00:00-08:00",
       "sky": 2,
@@ -422,6 +394,34 @@
       "pop": 88,
       "tempF": 59,
       "short": "Light Rain"
+    },
+    {
+      "t": "2026-12-20T22:00:00-08:00",
+      "sky": 65,
+      "pop": 47,
+      "tempF": 59,
+      "short": "Chance Light Rain"
+    },
+    {
+      "t": "2026-12-20T23:00:00-08:00",
+      "sky": 65,
+      "pop": 47,
+      "tempF": 58,
+      "short": "Chance Light Rain"
+    },
+    {
+      "t": "2026-12-21T00:00:00-08:00",
+      "sky": 65,
+      "pop": 47,
+      "tempF": 56,
+      "short": "Chance Light Rain"
+    },
+    {
+      "t": "2026-12-21T01:00:00-08:00",
+      "sky": 65,
+      "pop": 47,
+      "tempF": 55,
+      "short": "Chance Light Rain"
     }
   ]
 }
