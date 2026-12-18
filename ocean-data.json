@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T03:20:56.661820+00:00",
+  "updated": "2026-12-18T03:25:55.277993+00:00",
   "wave": {
     "name": "Estero Bluffs nearshore",
     "lat": 35.4492,
@@ -23,7 +23,7 @@
   },
   "wave_offshore": {
     "provenance": "NDBC buoy 46215 (raw offshore)",
-    "time": "2026-12-18T02:26:00+00:00",
+    "time": "2026-12-18T02:56:00+00:00",
     "wvht_m": 2.1,
     "wvht_ft": 6.89,
     "dpd_s": 22.0,
