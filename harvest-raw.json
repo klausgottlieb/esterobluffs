@@ -1,68 +1,54 @@
 {
-  "harvested_at": "2026-12-15T02:53:41.776293-08:00",
+  "harvested_at": "2026-12-21T13:44:24.959464-08:00",
   "events": [
     {
-      "title": "Cayucos Library Chair Yoga",
-      "recurrence": "weekly",
-      "window": "Every Tuesday, 11:00am–12:00pm, through end of season",
-      "chip_top": "Tue",
-      "chip_bottom": "11am",
-      "season_end": "2027-03-30",
-      "venue": "Cayucos Library, 310 B St",
+      "title": "Shoreline Inn Holiday Light Display",
+      "start": "2026-12-21T18:00:00-08:00",
+      "venue": "Shoreline Inn on the Beach, 1 N Ocean Ave",
       "area": "cayucos",
       "category": "community",
-      "organizer": "San Luis Obispo City-County Library",
-      "source_url": "https://sanluisobispo.librarycalendar.com/events/list",
-      "summary": "Gentle mindful-mobility chair yoga with instructor Helen Trevelyan at Cayucos Library. Free, drop-in.",
-      "confidence": 82
+      "organizer": "Shoreline Inn",
+      "source_url": "https://www.slocal.com/event/light-display-at-shoreline-inn/18894/",
+      "summary": "Over 25,000 lights illuminate the beachfront Shoreline Inn nightly 6–11:30 PM. Free & open to all; runs through Jan 4, 2027.",
+      "recurrence": "daily",
+      "window": "Every night 6:00 PM–11:30 PM through January 4, 2027",
+      "chip_top": "Nightly",
+      "chip_bottom": "6 PM",
+      "season_end": "2027-01-04",
+      "confidence": 97
     },
     {
-      "title": "Cayucos Library Storytime",
-      "recurrence": "weekly",
-      "window": "Every Wednesday, 10:30am–11:00am",
-      "chip_top": "Wed",
-      "chip_bottom": "10:30am",
-      "season_end": "2027-06-30",
-      "venue": "Cayucos Library Meeting Room, 310 B St",
-      "area": "cayucos",
-      "category": "library",
-      "organizer": "San Luis Obispo City-County Library",
-      "source_url": "https://sanluisobispo.librarycalendar.com/events/list",
-      "summary": "Weekly kids' storytime with books, songs, and movement for babies, toddlers, and preschoolers. Free.",
-      "confidence": 90
-    },
-    {
-      "title": "Cayucos Rotary Beach Cleanup",
-      "start": "2027-01-09T10:00:00-07:00",
+      "title": "Cayucos Rotary Beach Clean-Up",
+      "start": "2027-01-09T10:00:00-08:00",
       "venue": "Cayucos Pier",
       "area": "cayucos",
       "category": "community",
       "organizer": "Cayucos Rotary Club",
       "source_url": "https://rotarydistrict5240.org/clubinfo/cayucosrotary",
-      "summary": "Quarterly beach and pier cleanup by Cayucos Rotary and community volunteers. All welcome; meets at the pier.",
-      "confidence": 85
+      "summary": "Quarterly volunteer beach and pier-area cleanup hosted by Cayucos Rotary. All are welcome; 1-hour session starting at 10 AM.",
+      "confidence": 88
     },
     {
       "title": "EcoSLO King Tides Cleanup at Cayucos Pier",
-      "start": "2027-01-23T09:00:00-07:00",
-      "venue": "Cayucos Pier, Ocean Front Ave",
+      "start": "2027-01-23T09:00:00-08:00",
+      "venue": "Cayucos Pier",
       "area": "cayucos",
       "category": "community",
-      "organizer": "ECOSLO (Environmental Center of San Luis Obispo)",
+      "organizer": "EcoSLO",
       "source_url": "https://www.ecoslo.com/events",
-      "summary": "Post-king-tides beach and pier litter cleanup. Gloves, buckets, and grabbers provided; closed-toe shoes required. 9–11am.",
-      "confidence": 92
+      "summary": "Join EcoSLO for a 2-hour King Tides coastal cleanup at the Cayucos Pier. Gloves, buckets & grabbers provided; bring a reusable water bottle.",
+      "confidence": 85
     },
     {
       "title": "2027 Cayucos Sea Glass Festival",
       "start": "2027-03-13T00:00:00-07:00",
-      "venue": "Boradorri Garage, Cayucos",
+      "venue": "Boradorri Garage, 455 N Ocean Ave",
       "area": "cayucos",
       "category": "festival",
       "organizer": "Cayucos Chamber of Commerce",
       "source_url": "https://www.cayucoschamber.com/2027-cayucos-sea-glass-festival",
-      "summary": "Two-day festival returning after a hiatus: sea glass art, coastal jewelry, live music, local food & drinks. Mar 13–14.",
-      "confidence": 95
+      "summary": "Two-day festival returning after a hiatus: sea glass art, handcrafted jewelry, coastal vendors, local food & drinks, and live music overlooking the ocean.",
+      "confidence": 82
     }
   ]
 }
