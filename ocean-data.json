@@ -1,25 +1,25 @@
 {
-  "updated": "2026-12-21T06:05:18.950508+00:00",
+  "updated": "2026-12-21T06:10:16.782677+00:00",
   "wave": {
     "name": "Estero Bluffs nearshore",
     "lat": 35.4492,
     "lon": -120.916,
     "provenance": "CDIP MOP SL405 (modeled nearshore)",
-    "time": "2026-12-21T04:00:00+00:00",
-    "wvht_m": 1.83,
-    "wvht_ft": 6.01,
+    "time": "2026-12-21T05:00:00+00:00",
+    "wvht_m": 1.94,
+    "wvht_ft": 6.38,
     "dpd_s": 14.285714,
     "apd_s": null,
-    "mwd_deg": 233.92026,
+    "mwd_deg": 234.10387,
     "partition_measured": false
   },
   "wind": {
     "station": "46011",
     "name": "Santa Maria, CA (open ocean)",
-    "time": "2026-12-21T05:30:00+00:00",
-    "wspd_kt": 19.4,
+    "time": "2026-12-21T05:40:00+00:00",
+    "wspd_kt": 21.4,
     "gst_kt": 27.2,
-    "wdir_deg": 320.0
+    "wdir_deg": 300.0
   },
   "wave_offshore": {
     "provenance": "NDBC buoy 46215 (raw offshore)",
