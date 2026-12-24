@@ -1,43 +1,8 @@
 {
-  "updated": "2026-12-24T17:45:41.950659+00:00",
+  "updated": "2026-12-24T22:56:50.810797+00:00",
   "source": "NWS api.weather.gov",
   "office": "LOX",
   "hours": [
-    {
-      "t": "2026-12-24T09:00:00-08:00",
-      "sky": 63,
-      "pop": 0,
-      "tempF": 52,
-      "short": "Partly Sunny"
-    },
-    {
-      "t": "2026-12-24T10:00:00-08:00",
-      "sky": 78,
-      "pop": 0,
-      "tempF": 58,
-      "short": "Mostly Cloudy"
-    },
-    {
-      "t": "2026-12-24T11:00:00-08:00",
-      "sky": 78,
-      "pop": 0,
-      "tempF": 59,
-      "short": "Mostly Cloudy"
-    },
-    {
-      "t": "2026-12-24T12:00:00-08:00",
-      "sky": 78,
-      "pop": 0,
-      "tempF": 62,
-      "short": "Mostly Cloudy"
-    },
-    {
-      "t": "2026-12-24T13:00:00-08:00",
-      "sky": 78,
-      "pop": 0,
-      "tempF": 64,
-      "short": "Mostly Cloudy"
-    },
     {
       "t": "2026-12-24T14:00:00-08:00",
       "sky": 78,
@@ -422,6 +387,41 @@
       "pop": 57,
       "tempF": 61,
       "short": "Light Rain Likely"
+    },
+    {
+      "t": "2026-12-26T21:00:00-08:00",
+      "sky": 71,
+      "pop": 57,
+      "tempF": 59,
+      "short": "Light Rain Likely"
+    },
+    {
+      "t": "2026-12-26T22:00:00-08:00",
+      "sky": 34,
+      "pop": 12,
+      "tempF": 58,
+      "short": "Partly Cloudy"
+    },
+    {
+      "t": "2026-12-26T23:00:00-08:00",
+      "sky": 34,
+      "pop": 12,
+      "tempF": 58,
+      "short": "Partly Cloudy"
+    },
+    {
+      "t": "2026-12-27T00:00:00-08:00",
+      "sky": 34,
+      "pop": 12,
+      "tempF": 58,
+      "short": "Partly Cloudy"
+    },
+    {
+      "t": "2026-12-27T01:00:00-08:00",
+      "sky": 34,
+      "pop": 12,
+      "tempF": 58,
+      "short": "Partly Cloudy"
     }
   ]
 }
