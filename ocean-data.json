@@ -1,9 +1,27 @@
 {
-  "updated": "2026-12-27T13:36:00.424381+00:00",
+  "updated": "2026-12-27T13:41:09.093856+00:00",
   "wave": {
     "name": "Estero Bluffs nearshore",
     "lat": 35.4492,
     "lon": -120.916,
+    "provenance": "CDIP MOP SL405 (modeled nearshore)",
+    "time": "2026-12-27T12:00:00+00:00",
+    "wvht_m": 1.98,
+    "wvht_ft": 6.49,
+    "dpd_s": 15.384616,
+    "apd_s": null,
+    "mwd_deg": 232.0698,
+    "partition_measured": false
+  },
+  "wind": {
+    "station": "46011",
+    "name": "Santa Maria, CA (open ocean)",
+    "time": "2026-12-27T13:10:00+00:00",
+    "wspd_kt": 7.8,
+    "gst_kt": 11.7,
+    "wdir_deg": 70.0
+  },
+  "wave_offshore": {
     "provenance": "NDBC buoy 46215 (raw offshore)",
     "time": "2026-12-27T12:56:00+00:00",
     "wvht_m": 2.4,
@@ -12,22 +30,14 @@
     "apd_s": 9.5,
     "mwd_deg": 264.0,
     "partition_measured": true,
-    "swh_m": 1.8,
-    "swh_ft": 5.91,
+    "swh_m": 2.0,
+    "swh_ft": 6.56,
     "swp_s": 14.3,
     "swd_deg": 270,
-    "wwh_m": 1.5,
-    "wwh_ft": 4.92,
-    "wwp_s": 9.1,
-    "wwd_deg": 247.5,
+    "wwh_m": 1.6,
+    "wwh_ft": 5.25,
+    "wwp_s": 9.9,
+    "wwd_deg": 270,
     "steepness": "SWELL"
-  },
-  "wind": {
-    "station": "46011",
-    "name": "Santa Maria, CA (open ocean)",
-    "time": "2026-12-27T13:00:00+00:00",
-    "wspd_kt": 7.8,
-    "gst_kt": 11.7,
-    "wdir_deg": 70.0
   }
 }
