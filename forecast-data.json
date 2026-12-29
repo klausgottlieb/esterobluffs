@@ -1,427 +1,427 @@
 {
-  "updated": "2026-12-29T01:55:22.940934+00:00",
+  "updated": "2026-12-29T09:38:42.586836+00:00",
   "source": "NWS api.weather.gov",
   "office": "LOX",
   "hours": [
     {
-      "t": "2026-12-28T17:00:00-08:00",
-      "sky": 100,
-      "pop": 98,
-      "tempF": 55,
-      "short": "Light Rain"
-    },
-    {
-      "t": "2026-12-28T18:00:00-08:00",
-      "sky": 100,
-      "pop": 98,
-      "tempF": 53,
-      "short": "Light Rain"
-    },
-    {
-      "t": "2026-12-28T19:00:00-08:00",
-      "sky": 100,
-      "pop": 98,
-      "tempF": 53,
-      "short": "Light Rain"
-    },
-    {
-      "t": "2026-12-28T20:00:00-08:00",
-      "sky": 100,
-      "pop": 98,
-      "tempF": 53,
-      "short": "Light Rain"
-    },
-    {
-      "t": "2026-12-28T21:00:00-08:00",
-      "sky": 100,
-      "pop": 98,
-      "tempF": 52,
-      "short": "Light Rain"
-    },
-    {
-      "t": "2026-12-28T22:00:00-08:00",
-      "sky": 78,
-      "pop": 47,
-      "tempF": 52,
-      "short": "Chance Light Rain"
-    },
-    {
-      "t": "2026-12-28T23:00:00-08:00",
-      "sky": 78,
-      "pop": 47,
-      "tempF": 52,
-      "short": "Chance Light Rain"
-    },
-    {
-      "t": "2026-12-29T00:00:00-08:00",
-      "sky": 78,
-      "pop": 47,
-      "tempF": 52,
-      "short": "Chance Light Rain"
-    },
-    {
       "t": "2026-12-29T01:00:00-08:00",
-      "sky": 78,
-      "pop": 47,
-      "tempF": 52,
+      "sky": 72,
+      "pop": 50,
+      "tempF": 51,
       "short": "Chance Light Rain"
     },
     {
       "t": "2026-12-29T02:00:00-08:00",
-      "sky": 78,
-      "pop": 47,
-      "tempF": 52,
+      "sky": 72,
+      "pop": 50,
+      "tempF": 51,
       "short": "Chance Light Rain"
     },
     {
       "t": "2026-12-29T03:00:00-08:00",
-      "sky": 78,
-      "pop": 47,
-      "tempF": 52,
+      "sky": 72,
+      "pop": 50,
+      "tempF": 51,
       "short": "Chance Light Rain"
     },
     {
       "t": "2026-12-29T04:00:00-08:00",
       "sky": 80,
-      "pop": 41,
-      "tempF": 52,
-      "short": "Chance Light Rain"
+      "pop": 22,
+      "tempF": 51,
+      "short": "Slight Chance Light Rain"
     },
     {
       "t": "2026-12-29T05:00:00-08:00",
       "sky": 80,
-      "pop": 41,
-      "tempF": 52,
-      "short": "Chance Light Rain"
+      "pop": 22,
+      "tempF": 51,
+      "short": "Slight Chance Light Rain"
     },
     {
       "t": "2026-12-29T06:00:00-08:00",
       "sky": 80,
-      "pop": 41,
+      "pop": 22,
       "tempF": 51,
-      "short": "Chance Light Rain"
+      "short": "Slight Chance Light Rain"
     },
     {
       "t": "2026-12-29T07:00:00-08:00",
       "sky": 80,
-      "pop": 41,
+      "pop": 22,
       "tempF": 51,
-      "short": "Chance Light Rain"
+      "short": "Slight Chance Light Rain"
     },
     {
       "t": "2026-12-29T08:00:00-08:00",
       "sky": 80,
-      "pop": 41,
-      "tempF": 53,
-      "short": "Chance Light Rain"
+      "pop": 22,
+      "tempF": 51,
+      "short": "Slight Chance Light Rain"
     },
     {
       "t": "2026-12-29T09:00:00-08:00",
       "sky": 80,
-      "pop": 41,
-      "tempF": 55,
-      "short": "Chance Light Rain"
+      "pop": 22,
+      "tempF": 53,
+      "short": "Slight Chance Light Rain"
     },
     {
       "t": "2026-12-29T10:00:00-08:00",
-      "sky": 93,
-      "pop": 61,
-      "tempF": 56,
-      "short": "Light Rain Likely"
+      "sky": 94,
+      "pop": 47,
+      "tempF": 58,
+      "short": "Chance Light Rain"
     },
     {
       "t": "2026-12-29T11:00:00-08:00",
-      "sky": 93,
-      "pop": 61,
+      "sky": 94,
+      "pop": 47,
       "tempF": 58,
-      "short": "Light Rain Likely"
+      "short": "Chance Light Rain"
     },
     {
       "t": "2026-12-29T12:00:00-08:00",
-      "sky": 93,
-      "pop": 61,
+      "sky": 94,
+      "pop": 47,
       "tempF": 58,
-      "short": "Light Rain Likely"
+      "short": "Chance Light Rain"
     },
     {
       "t": "2026-12-29T13:00:00-08:00",
-      "sky": 93,
-      "pop": 61,
+      "sky": 94,
+      "pop": 47,
       "tempF": 58,
-      "short": "Light Rain Likely"
+      "short": "Chance Light Rain"
     },
     {
       "t": "2026-12-29T14:00:00-08:00",
-      "sky": 93,
-      "pop": 61,
+      "sky": 94,
+      "pop": 47,
       "tempF": 60,
-      "short": "Light Rain Likely"
+      "short": "Chance Light Rain"
     },
     {
       "t": "2026-12-29T15:00:00-08:00",
-      "sky": 93,
-      "pop": 61,
+      "sky": 94,
+      "pop": 47,
+      "tempF": 60,
+      "short": "Chance Light Rain"
+    },
+    {
+      "t": "2026-12-29T16:00:00-08:00",
+      "sky": 94,
+      "pop": 64,
+      "tempF": 58,
+      "short": "Light Rain Likely"
+    },
+    {
+      "t": "2026-12-29T17:00:00-08:00",
+      "sky": 94,
+      "pop": 64,
       "tempF": 60,
       "short": "Light Rain Likely"
     },
     {
-      "t": "2026-12-29T16:00:00-08:00",
-      "sky": 93,
-      "pop": 77,
-      "tempF": 58,
-      "short": "Light Rain"
-    },
-    {
-      "t": "2026-12-29T17:00:00-08:00",
-      "sky": 93,
-      "pop": 77,
-      "tempF": 58,
-      "short": "Light Rain"
-    },
-    {
       "t": "2026-12-29T18:00:00-08:00",
-      "sky": 93,
-      "pop": 77,
-      "tempF": 58,
-      "short": "Light Rain"
+      "sky": 94,
+      "pop": 64,
+      "tempF": 60,
+      "short": "Light Rain Likely"
     },
     {
       "t": "2026-12-29T19:00:00-08:00",
-      "sky": 93,
-      "pop": 77,
+      "sky": 94,
+      "pop": 64,
       "tempF": 60,
-      "short": "Light Rain"
+      "short": "Light Rain Likely"
     },
     {
       "t": "2026-12-29T20:00:00-08:00",
-      "sky": 93,
-      "pop": 77,
+      "sky": 94,
+      "pop": 64,
       "tempF": 58,
-      "short": "Light Rain"
+      "short": "Light Rain Likely"
     },
     {
       "t": "2026-12-29T21:00:00-08:00",
-      "sky": 93,
-      "pop": 77,
+      "sky": 94,
+      "pop": 64,
       "tempF": 58,
-      "short": "Light Rain"
+      "short": "Light Rain Likely"
     },
     {
       "t": "2026-12-29T22:00:00-08:00",
       "sky": 100,
-      "pop": 99,
-      "tempF": 58,
-      "short": "Rain"
+      "pop": 94,
+      "tempF": 59,
+      "short": "Light Rain"
     },
     {
       "t": "2026-12-29T23:00:00-08:00",
       "sky": 100,
-      "pop": 99,
-      "tempF": 59,
-      "short": "Rain"
+      "pop": 94,
+      "tempF": 61,
+      "short": "Light Rain"
     },
     {
       "t": "2026-12-30T00:00:00-08:00",
       "sky": 100,
-      "pop": 99,
+      "pop": 94,
       "tempF": 61,
-      "short": "Rain"
+      "short": "Light Rain"
     },
     {
       "t": "2026-12-30T01:00:00-08:00",
       "sky": 100,
-      "pop": 99,
-      "tempF": 61,
-      "short": "Rain"
+      "pop": 94,
+      "tempF": 62,
+      "short": "Light Rain"
     },
     {
       "t": "2026-12-30T02:00:00-08:00",
       "sky": 100,
-      "pop": 99,
+      "pop": 94,
       "tempF": 62,
-      "short": "Rain"
+      "short": "Light Rain"
     },
     {
       "t": "2026-12-30T03:00:00-08:00",
       "sky": 100,
-      "pop": 99,
+      "pop": 94,
       "tempF": 62,
-      "short": "Rain"
+      "short": "Light Rain"
     },
     {
       "t": "2026-12-30T04:00:00-08:00",
       "sky": 100,
-      "pop": 99,
-      "tempF": 62,
+      "pop": 100,
+      "tempF": 63,
       "short": "Rain"
     },
     {
       "t": "2026-12-30T05:00:00-08:00",
       "sky": 100,
-      "pop": 99,
-      "tempF": 62,
+      "pop": 100,
+      "tempF": 63,
       "short": "Rain"
     },
     {
       "t": "2026-12-30T06:00:00-08:00",
       "sky": 100,
-      "pop": 99,
-      "tempF": 62,
+      "pop": 100,
+      "tempF": 63,
       "short": "Rain"
     },
     {
       "t": "2026-12-30T07:00:00-08:00",
       "sky": 100,
-      "pop": 99,
-      "tempF": 62,
+      "pop": 100,
+      "tempF": 63,
       "short": "Rain"
     },
     {
       "t": "2026-12-30T08:00:00-08:00",
       "sky": 100,
-      "pop": 99,
+      "pop": 100,
       "tempF": 62,
       "short": "Rain"
     },
     {
       "t": "2026-12-30T09:00:00-08:00",
       "sky": 100,
-      "pop": 99,
+      "pop": 100,
       "tempF": 62,
       "short": "Rain"
     },
     {
       "t": "2026-12-30T10:00:00-08:00",
-      "sky": 100,
-      "pop": 93,
+      "sky": 97,
+      "pop": 87,
       "tempF": 62,
-      "short": "Light Rain"
+      "short": "Rain"
     },
     {
       "t": "2026-12-30T11:00:00-08:00",
-      "sky": 100,
-      "pop": 93,
-      "tempF": 61,
-      "short": "Light Rain"
+      "sky": 97,
+      "pop": 87,
+      "tempF": 62,
+      "short": "Rain"
     },
     {
       "t": "2026-12-30T12:00:00-08:00",
-      "sky": 100,
-      "pop": 93,
+      "sky": 97,
+      "pop": 87,
       "tempF": 60,
-      "short": "Light Rain"
+      "short": "Rain"
     },
     {
       "t": "2026-12-30T13:00:00-08:00",
-      "sky": 100,
-      "pop": 93,
-      "tempF": 59,
-      "short": "Light Rain"
+      "sky": 97,
+      "pop": 87,
+      "tempF": 60,
+      "short": "Rain"
     },
     {
       "t": "2026-12-30T14:00:00-08:00",
-      "sky": 100,
-      "pop": 93,
-      "tempF": 59,
-      "short": "Light Rain"
+      "sky": 97,
+      "pop": 87,
+      "tempF": 60,
+      "short": "Rain"
     },
     {
       "t": "2026-12-30T15:00:00-08:00",
-      "sky": 100,
-      "pop": 93,
-      "tempF": 59,
-      "short": "Light Rain"
+      "sky": 97,
+      "pop": 87,
+      "tempF": 60,
+      "short": "Rain"
     },
     {
       "t": "2026-12-30T16:00:00-08:00",
-      "sky": 87,
-      "pop": 78,
+      "sky": 100,
+      "pop": 94,
       "tempF": 59,
       "short": "Light Rain"
     },
     {
       "t": "2026-12-30T17:00:00-08:00",
-      "sky": 87,
-      "pop": 78,
-      "tempF": 60,
+      "sky": 100,
+      "pop": 94,
+      "tempF": 59,
       "short": "Light Rain"
     },
     {
       "t": "2026-12-30T18:00:00-08:00",
-      "sky": 87,
-      "pop": 78,
-      "tempF": 60,
+      "sky": 100,
+      "pop": 94,
+      "tempF": 59,
       "short": "Light Rain"
     },
     {
       "t": "2026-12-30T19:00:00-08:00",
-      "sky": 87,
-      "pop": 78,
+      "sky": 100,
+      "pop": 94,
       "tempF": 59,
       "short": "Light Rain"
     },
     {
       "t": "2026-12-30T20:00:00-08:00",
-      "sky": 87,
-      "pop": 78,
+      "sky": 100,
+      "pop": 94,
       "tempF": 58,
       "short": "Light Rain"
     },
     {
       "t": "2026-12-30T21:00:00-08:00",
-      "sky": 87,
-      "pop": 78,
+      "sky": 100,
+      "pop": 94,
       "tempF": 57,
       "short": "Light Rain"
     },
     {
       "t": "2026-12-30T22:00:00-08:00",
-      "sky": 100,
-      "pop": 92,
+      "sky": 91,
+      "pop": 79,
       "tempF": 57,
       "short": "Light Rain"
     },
     {
       "t": "2026-12-30T23:00:00-08:00",
-      "sky": 100,
-      "pop": 92,
-      "tempF": 58,
+      "sky": 91,
+      "pop": 79,
+      "tempF": 57,
       "short": "Light Rain"
     },
     {
       "t": "2026-12-31T00:00:00-08:00",
-      "sky": 100,
-      "pop": 92,
-      "tempF": 60,
+      "sky": 91,
+      "pop": 79,
+      "tempF": 58,
       "short": "Light Rain"
     },
     {
       "t": "2026-12-31T01:00:00-08:00",
-      "sky": 100,
-      "pop": 92,
-      "tempF": 61,
+      "sky": 91,
+      "pop": 79,
+      "tempF": 59,
       "short": "Light Rain"
     },
     {
       "t": "2026-12-31T02:00:00-08:00",
-      "sky": 100,
-      "pop": 92,
-      "tempF": 61,
+      "sky": 91,
+      "pop": 79,
+      "tempF": 59,
       "short": "Light Rain"
     },
     {
       "t": "2026-12-31T03:00:00-08:00",
-      "sky": 100,
-      "pop": 92,
-      "tempF": 61,
+      "sky": 91,
+      "pop": 79,
+      "tempF": 59,
       "short": "Light Rain"
     },
     {
       "t": "2026-12-31T04:00:00-08:00",
       "sky": 100,
       "pop": 95,
-      "tempF": 61,
-      "short": "Rain"
+      "tempF": 59,
+      "short": "Light Rain"
+    },
+    {
+      "t": "2026-12-31T05:00:00-08:00",
+      "sky": 100,
+      "pop": 95,
+      "tempF": 58,
+      "short": "Light Rain"
+    },
+    {
+      "t": "2026-12-31T06:00:00-08:00",
+      "sky": 100,
+      "pop": 95,
+      "tempF": 57,
+      "short": "Light Rain"
+    },
+    {
+      "t": "2026-12-31T07:00:00-08:00",
+      "sky": 100,
+      "pop": 95,
+      "tempF": 59,
+      "short": "Light Rain"
+    },
+    {
+      "t": "2026-12-31T08:00:00-08:00",
+      "sky": 100,
+      "pop": 95,
+      "tempF": 57,
+      "short": "Light Rain"
+    },
+    {
+      "t": "2026-12-31T09:00:00-08:00",
+      "sky": 100,
+      "pop": 95,
+      "tempF": 60,
+      "short": "Light Rain"
+    },
+    {
+      "t": "2026-12-31T10:00:00-08:00",
+      "sky": 99,
+      "pop": 90,
+      "tempF": 60,
+      "short": "Light Rain"
+    },
+    {
+      "t": "2026-12-31T11:00:00-08:00",
+      "sky": 99,
+      "pop": 90,
+      "tempF": 59,
+      "short": "Light Rain"
+    },
+    {
+      "t": "2026-12-31T12:00:00-08:00",
+      "sky": 99,
+      "pop": 90,
+      "tempF": 58,
+      "short": "Light Rain"
     }
   ]
 }
