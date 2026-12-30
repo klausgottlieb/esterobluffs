@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T22:25:36.314879+00:00",
+  "updated": "2026-12-30T22:30:35.201458+00:00",
   "wave": {
     "name": "Estero Bluffs nearshore",
     "lat": 35.4492,
@@ -16,10 +16,10 @@
   "wind": {
     "station": "46011",
     "name": "Santa Maria, CA (open ocean)",
-    "time": "2026-12-30T21:50:00+00:00",
+    "time": "2026-12-30T22:00:00+00:00",
     "wspd_kt": 27.2,
-    "gst_kt": 33.0,
-    "wdir_deg": 190.0
+    "gst_kt": 35.0,
+    "wdir_deg": 200.0
   },
   "wave_offshore": {
     "provenance": "NDBC buoy 46215 (raw offshore)",
