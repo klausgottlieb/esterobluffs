@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T11:30:38.448474+00:00",
+  "updated": "2026-12-30T11:35:40.941848+00:00",
   "station": {
     "name": "Bluff House Station Cayucos",
     "id": "219965",
@@ -7,20 +7,20 @@
     "lat": 35.44921,
     "lon": -120.91595
   },
-  "time": "2026-12-30T11:30:19+00:00",
+  "time": "2026-12-30T11:35:19+00:00",
   "air_f": 63,
   "feels_f": 63,
   "dew_f": 58,
   "humidity": 86,
   "wind_mph": 11,
-  "gust_mph": 21,
+  "gust_mph": 19,
   "lull_mph": 3,
-  "wind_dir": 191,
-  "pressure_mb": 993.4,
+  "wind_dir": 225,
+  "pressure_mb": 992.0,
   "pressure_trend": "steady",
   "uv": 0.0,
   "solar_wm2": 0,
-  "rain_in_today": 0.58,
+  "rain_in_today": 0.68,
   "lightning_count": 0,
   "lightning_mi": 20.5
 }
