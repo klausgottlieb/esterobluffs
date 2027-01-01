@@ -1,427 +1,427 @@
 {
-  "updated": "2027-01-01T17:26:48.479184+00:00",
+  "updated": "2027-01-01T23:39:38.480079+00:00",
   "source": "NWS api.weather.gov",
   "office": "LOX",
   "hours": [
     {
-      "t": "2027-01-01T09:00:00-08:00",
-      "sky": 100,
-      "pop": 100,
-      "tempF": 54,
-      "short": "Rain"
-    },
-    {
-      "t": "2027-01-01T10:00:00-08:00",
-      "sky": 92,
-      "pop": 100,
-      "tempF": 54,
-      "short": "Light Rain Likely"
-    },
-    {
-      "t": "2027-01-01T11:00:00-08:00",
-      "sky": 92,
-      "pop": 100,
-      "tempF": 54,
-      "short": "Light Rain Likely"
-    },
-    {
-      "t": "2027-01-01T12:00:00-08:00",
-      "sky": 92,
-      "pop": 100,
-      "tempF": 54,
-      "short": "Light Rain Likely"
-    },
-    {
-      "t": "2027-01-01T13:00:00-08:00",
-      "sky": 92,
-      "pop": 100,
-      "tempF": 57,
-      "short": "Light Rain Likely"
-    },
-    {
-      "t": "2027-01-01T14:00:00-08:00",
-      "sky": 92,
-      "pop": 100,
-      "tempF": 57,
-      "short": "Light Rain Likely"
-    },
-    {
       "t": "2027-01-01T15:00:00-08:00",
       "sky": 92,
-      "pop": 100,
-      "tempF": 57,
-      "short": "Light Rain Likely"
+      "pop": 42,
+      "tempF": 55,
+      "short": "Chance Light Rain"
     },
     {
       "t": "2027-01-01T16:00:00-08:00",
-      "sky": 89,
-      "pop": 70,
-      "tempF": 55,
-      "short": "Light Rain Likely"
+      "sky": 85,
+      "pop": 27,
+      "tempF": 54,
+      "short": "Chance Light Rain"
     },
     {
       "t": "2027-01-01T17:00:00-08:00",
-      "sky": 89,
-      "pop": 70,
-      "tempF": 53,
-      "short": "Light Rain Likely"
+      "sky": 85,
+      "pop": 27,
+      "tempF": 50,
+      "short": "Chance Light Rain"
     },
     {
       "t": "2027-01-01T18:00:00-08:00",
-      "sky": 89,
-      "pop": 70,
-      "tempF": 51,
-      "short": "Light Rain Likely"
+      "sky": 85,
+      "pop": 27,
+      "tempF": 49,
+      "short": "Chance Light Rain"
     },
     {
       "t": "2027-01-01T19:00:00-08:00",
-      "sky": 89,
-      "pop": 70,
-      "tempF": 51,
-      "short": "Light Rain Likely"
+      "sky": 85,
+      "pop": 27,
+      "tempF": 49,
+      "short": "Chance Light Rain"
     },
     {
       "t": "2027-01-01T20:00:00-08:00",
-      "sky": 89,
-      "pop": 70,
-      "tempF": 51,
-      "short": "Light Rain Likely"
+      "sky": 85,
+      "pop": 27,
+      "tempF": 47,
+      "short": "Chance Light Rain"
     },
     {
       "t": "2027-01-01T21:00:00-08:00",
-      "sky": 89,
-      "pop": 70,
-      "tempF": 49,
-      "short": "Light Rain Likely"
+      "sky": 85,
+      "pop": 27,
+      "tempF": 47,
+      "short": "Chance Light Rain"
     },
     {
       "t": "2027-01-01T22:00:00-08:00",
-      "sky": 71,
-      "pop": 43,
-      "tempF": 49,
+      "sky": 67,
+      "pop": 37,
+      "tempF": 47,
       "short": "Chance Light Rain"
     },
     {
       "t": "2027-01-01T23:00:00-08:00",
-      "sky": 71,
-      "pop": 43,
-      "tempF": 49,
+      "sky": 67,
+      "pop": 37,
+      "tempF": 47,
       "short": "Chance Light Rain"
     },
     {
       "t": "2027-01-02T00:00:00-08:00",
-      "sky": 71,
-      "pop": 43,
-      "tempF": 49,
+      "sky": 67,
+      "pop": 37,
+      "tempF": 47,
       "short": "Chance Light Rain"
     },
     {
       "t": "2027-01-02T01:00:00-08:00",
-      "sky": 71,
-      "pop": 43,
-      "tempF": 51,
+      "sky": 67,
+      "pop": 37,
+      "tempF": 49,
       "short": "Chance Light Rain"
     },
     {
       "t": "2027-01-02T02:00:00-08:00",
-      "sky": 71,
-      "pop": 43,
-      "tempF": 51,
+      "sky": 67,
+      "pop": 37,
+      "tempF": 49,
       "short": "Chance Light Rain"
     },
     {
       "t": "2027-01-02T03:00:00-08:00",
-      "sky": 71,
+      "sky": 67,
+      "pop": 37,
+      "tempF": 49,
+      "short": "Chance Light Rain"
+    },
+    {
+      "t": "2027-01-02T04:00:00-08:00",
+      "sky": 62,
+      "pop": 43,
+      "tempF": 49,
+      "short": "Chance Light Rain"
+    },
+    {
+      "t": "2027-01-02T05:00:00-08:00",
+      "sky": 62,
+      "pop": 43,
+      "tempF": 47,
+      "short": "Chance Light Rain"
+    },
+    {
+      "t": "2027-01-02T06:00:00-08:00",
+      "sky": 62,
+      "pop": 43,
+      "tempF": 47,
+      "short": "Chance Light Rain"
+    },
+    {
+      "t": "2027-01-02T07:00:00-08:00",
+      "sky": 62,
+      "pop": 43,
+      "tempF": 47,
+      "short": "Chance Light Rain"
+    },
+    {
+      "t": "2027-01-02T08:00:00-08:00",
+      "sky": 62,
+      "pop": 43,
+      "tempF": 48,
+      "short": "Chance Light Rain"
+    },
+    {
+      "t": "2027-01-02T09:00:00-08:00",
+      "sky": 62,
       "pop": 43,
       "tempF": 51,
       "short": "Chance Light Rain"
     },
     {
-      "t": "2027-01-02T04:00:00-08:00",
-      "sky": 79,
-      "pop": 68,
-      "tempF": 49,
-      "short": "Light Rain Likely"
-    },
-    {
-      "t": "2027-01-02T05:00:00-08:00",
-      "sky": 79,
-      "pop": 68,
-      "tempF": 49,
-      "short": "Light Rain Likely"
-    },
-    {
-      "t": "2027-01-02T06:00:00-08:00",
-      "sky": 79,
-      "pop": 68,
-      "tempF": 49,
-      "short": "Light Rain Likely"
-    },
-    {
-      "t": "2027-01-02T07:00:00-08:00",
-      "sky": 79,
-      "pop": 68,
-      "tempF": 49,
-      "short": "Light Rain Likely"
-    },
-    {
-      "t": "2027-01-02T08:00:00-08:00",
-      "sky": 79,
-      "pop": 68,
-      "tempF": 49,
-      "short": "Light Rain Likely"
-    },
-    {
-      "t": "2027-01-02T09:00:00-08:00",
-      "sky": 79,
-      "pop": 68,
-      "tempF": 52,
-      "short": "Light Rain Likely"
-    },
-    {
       "t": "2027-01-02T10:00:00-08:00",
-      "sky": 33,
-      "pop": 18,
-      "tempF": 56,
-      "short": "Slight Chance Light Rain"
+      "sky": 32,
+      "pop": 8,
+      "tempF": 54,
+      "short": "Mostly Sunny"
     },
     {
       "t": "2027-01-02T11:00:00-08:00",
-      "sky": 33,
-      "pop": 18,
-      "tempF": 57,
-      "short": "Slight Chance Light Rain"
+      "sky": 32,
+      "pop": 8,
+      "tempF": 56,
+      "short": "Mostly Sunny"
     },
     {
       "t": "2027-01-02T12:00:00-08:00",
-      "sky": 33,
-      "pop": 18,
-      "tempF": 59,
-      "short": "Slight Chance Light Rain"
+      "sky": 32,
+      "pop": 8,
+      "tempF": 57,
+      "short": "Mostly Sunny"
     },
     {
       "t": "2027-01-02T13:00:00-08:00",
-      "sky": 33,
-      "pop": 18,
-      "tempF": 59,
-      "short": "Slight Chance Light Rain"
+      "sky": 32,
+      "pop": 8,
+      "tempF": 57,
+      "short": "Mostly Sunny"
     },
     {
       "t": "2027-01-02T14:00:00-08:00",
-      "sky": 33,
-      "pop": 18,
-      "tempF": 59,
-      "short": "Slight Chance Light Rain"
+      "sky": 32,
+      "pop": 8,
+      "tempF": 57,
+      "short": "Mostly Sunny"
     },
     {
       "t": "2027-01-02T15:00:00-08:00",
-      "sky": 33,
-      "pop": 18,
-      "tempF": 59,
-      "short": "Slight Chance Light Rain"
+      "sky": 32,
+      "pop": 8,
+      "tempF": 57,
+      "short": "Mostly Sunny"
     },
     {
       "t": "2027-01-02T16:00:00-08:00",
-      "sky": 34,
+      "sky": 41,
       "pop": 1,
-      "tempF": 58,
+      "tempF": 56,
       "short": "Mostly Sunny"
     },
     {
       "t": "2027-01-02T17:00:00-08:00",
-      "sky": 34,
+      "sky": 41,
       "pop": 1,
-      "tempF": 55,
+      "tempF": 53,
       "short": "Mostly Sunny"
     },
     {
       "t": "2027-01-02T18:00:00-08:00",
-      "sky": 34,
+      "sky": 41,
       "pop": 1,
-      "tempF": 53,
+      "tempF": 51,
       "short": "Partly Cloudy"
     },
     {
       "t": "2027-01-02T19:00:00-08:00",
-      "sky": 34,
+      "sky": 41,
       "pop": 1,
-      "tempF": 52,
+      "tempF": 49,
       "short": "Partly Cloudy"
     },
     {
       "t": "2027-01-02T20:00:00-08:00",
-      "sky": 34,
+      "sky": 41,
       "pop": 1,
-      "tempF": 51,
+      "tempF": 49,
       "short": "Partly Cloudy"
     },
     {
       "t": "2027-01-02T21:00:00-08:00",
-      "sky": 34,
+      "sky": 41,
       "pop": 1,
-      "tempF": 50,
+      "tempF": 48,
       "short": "Partly Cloudy"
     },
     {
       "t": "2027-01-02T22:00:00-08:00",
-      "sky": 72,
-      "pop": 1,
-      "tempF": 49,
-      "short": "Mostly Cloudy"
+      "sky": 91,
+      "pop": 25,
+      "tempF": 48,
+      "short": "Chance Light Rain"
     },
     {
       "t": "2027-01-02T23:00:00-08:00",
-      "sky": 72,
-      "pop": 1,
-      "tempF": 49,
-      "short": "Mostly Cloudy"
+      "sky": 91,
+      "pop": 25,
+      "tempF": 48,
+      "short": "Chance Light Rain"
     },
     {
       "t": "2027-01-03T00:00:00-08:00",
-      "sky": 72,
-      "pop": 1,
-      "tempF": 50,
-      "short": "Mostly Cloudy"
+      "sky": 91,
+      "pop": 25,
+      "tempF": 49,
+      "short": "Chance Light Rain"
     },
     {
       "t": "2027-01-03T01:00:00-08:00",
-      "sky": 72,
-      "pop": 1,
-      "tempF": 50,
-      "short": "Mostly Cloudy"
+      "sky": 91,
+      "pop": 25,
+      "tempF": 49,
+      "short": "Chance Light Rain"
     },
     {
       "t": "2027-01-03T02:00:00-08:00",
-      "sky": 72,
-      "pop": 1,
+      "sky": 91,
+      "pop": 25,
       "tempF": 51,
-      "short": "Mostly Cloudy"
+      "short": "Chance Light Rain"
     },
     {
       "t": "2027-01-03T03:00:00-08:00",
-      "sky": 72,
-      "pop": 1,
+      "sky": 91,
+      "pop": 25,
       "tempF": 51,
-      "short": "Mostly Cloudy"
+      "short": "Chance Light Rain"
     },
     {
       "t": "2027-01-03T04:00:00-08:00",
-      "sky": 98,
-      "pop": 89,
-      "tempF": 51,
+      "sky": 100,
+      "pop": 96,
+      "tempF": 52,
       "short": "Rain"
     },
     {
       "t": "2027-01-03T05:00:00-08:00",
-      "sky": 98,
-      "pop": 89,
+      "sky": 100,
+      "pop": 96,
       "tempF": 52,
       "short": "Rain"
     },
     {
       "t": "2027-01-03T06:00:00-08:00",
-      "sky": 98,
-      "pop": 89,
+      "sky": 100,
+      "pop": 96,
       "tempF": 52,
       "short": "Rain"
     },
     {
       "t": "2027-01-03T07:00:00-08:00",
-      "sky": 98,
-      "pop": 89,
+      "sky": 100,
+      "pop": 96,
       "tempF": 53,
       "short": "Rain"
     },
     {
       "t": "2027-01-03T08:00:00-08:00",
-      "sky": 98,
-      "pop": 89,
-      "tempF": 53,
+      "sky": 100,
+      "pop": 96,
+      "tempF": 54,
       "short": "Rain"
     },
     {
       "t": "2027-01-03T09:00:00-08:00",
-      "sky": 98,
-      "pop": 89,
-      "tempF": 54,
+      "sky": 100,
+      "pop": 96,
+      "tempF": 55,
       "short": "Rain"
     },
     {
       "t": "2027-01-03T10:00:00-08:00",
       "sky": 100,
-      "pop": 99,
-      "tempF": 55,
+      "pop": 100,
+      "tempF": 56,
       "short": "Rain"
     },
     {
       "t": "2027-01-03T11:00:00-08:00",
       "sky": 100,
-      "pop": 99,
-      "tempF": 56,
+      "pop": 100,
+      "tempF": 57,
       "short": "Rain"
     },
     {
       "t": "2027-01-03T12:00:00-08:00",
       "sky": 100,
-      "pop": 99,
-      "tempF": 57,
+      "pop": 100,
+      "tempF": 58,
       "short": "Rain"
     },
     {
       "t": "2027-01-03T13:00:00-08:00",
       "sky": 100,
-      "pop": 99,
-      "tempF": 58,
+      "pop": 100,
+      "tempF": 59,
       "short": "Rain"
     },
     {
       "t": "2027-01-03T14:00:00-08:00",
       "sky": 100,
-      "pop": 99,
+      "pop": 100,
       "tempF": 59,
       "short": "Rain"
     },
     {
       "t": "2027-01-03T15:00:00-08:00",
       "sky": 100,
-      "pop": 99,
-      "tempF": 60,
+      "pop": 100,
+      "tempF": 59,
       "short": "Rain"
     },
     {
       "t": "2027-01-03T16:00:00-08:00",
-      "sky": 78,
-      "pop": 56,
-      "tempF": 60,
-      "short": "Light Rain Likely"
+      "sky": 68,
+      "pop": 52,
+      "tempF": 58,
+      "short": "Chance Light Rain"
     },
     {
       "t": "2027-01-03T17:00:00-08:00",
-      "sky": 78,
-      "pop": 56,
-      "tempF": 59,
-      "short": "Light Rain Likely"
+      "sky": 68,
+      "pop": 52,
+      "tempF": 57,
+      "short": "Chance Light Rain"
     },
     {
       "t": "2027-01-03T18:00:00-08:00",
-      "sky": 78,
-      "pop": 56,
-      "tempF": 58,
-      "short": "Light Rain Likely"
+      "sky": 68,
+      "pop": 52,
+      "tempF": 56,
+      "short": "Chance Light Rain"
     },
     {
       "t": "2027-01-03T19:00:00-08:00",
-      "sky": 78,
-      "pop": 56,
-      "tempF": 56,
-      "short": "Light Rain Likely"
+      "sky": 68,
+      "pop": 52,
+      "tempF": 55,
+      "short": "Chance Light Rain"
     },
     {
       "t": "2027-01-03T20:00:00-08:00",
-      "sky": 78,
-      "pop": 56,
-      "tempF": 55,
-      "short": "Light Rain Likely"
+      "sky": 68,
+      "pop": 52,
+      "tempF": 54,
+      "short": "Chance Light Rain"
+    },
+    {
+      "t": "2027-01-03T21:00:00-08:00",
+      "sky": 68,
+      "pop": 52,
+      "tempF": 54,
+      "short": "Chance Light Rain"
+    },
+    {
+      "t": "2027-01-03T22:00:00-08:00",
+      "sky": 54,
+      "pop": 9,
+      "tempF": 53,
+      "short": "Mostly Cloudy"
+    },
+    {
+      "t": "2027-01-03T23:00:00-08:00",
+      "sky": 54,
+      "pop": 9,
+      "tempF": 53,
+      "short": "Mostly Cloudy"
+    },
+    {
+      "t": "2027-01-04T00:00:00-08:00",
+      "sky": 54,
+      "pop": 9,
+      "tempF": 53,
+      "short": "Mostly Cloudy"
+    },
+    {
+      "t": "2027-01-04T01:00:00-08:00",
+      "sky": 54,
+      "pop": 9,
+      "tempF": 53,
+      "short": "Mostly Cloudy"
+    },
+    {
+      "t": "2027-01-04T02:00:00-08:00",
+      "sky": 54,
+      "pop": 9,
+      "tempF": 53,
+      "short": "Mostly Cloudy"
     }
   ]
 }
