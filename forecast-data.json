@@ -1,50 +1,8 @@
 {
-  "updated": "2026-12-31T18:46:53.549289+00:00",
+  "updated": "2027-01-01T00:37:40.217772+00:00",
   "source": "NWS api.weather.gov",
   "office": "LOX",
   "hours": [
-    {
-      "t": "2026-12-31T10:00:00-08:00",
-      "sky": 100,
-      "pop": 100,
-      "tempF": 57,
-      "short": "Light Rain"
-    },
-    {
-      "t": "2026-12-31T11:00:00-08:00",
-      "sky": 100,
-      "pop": 100,
-      "tempF": 58,
-      "short": "Light Rain"
-    },
-    {
-      "t": "2026-12-31T12:00:00-08:00",
-      "sky": 100,
-      "pop": 100,
-      "tempF": 59,
-      "short": "Light Rain"
-    },
-    {
-      "t": "2026-12-31T13:00:00-08:00",
-      "sky": 100,
-      "pop": 100,
-      "tempF": 58,
-      "short": "Light Rain"
-    },
-    {
-      "t": "2026-12-31T14:00:00-08:00",
-      "sky": 100,
-      "pop": 100,
-      "tempF": 58,
-      "short": "Light Rain"
-    },
-    {
-      "t": "2026-12-31T15:00:00-08:00",
-      "sky": 100,
-      "pop": 100,
-      "tempF": 58,
-      "short": "Light Rain"
-    },
     {
       "t": "2026-12-31T16:00:00-08:00",
       "sky": 95,
@@ -422,6 +380,48 @@
       "pop": 0,
       "tempF": 50,
       "short": "Partly Cloudy"
+    },
+    {
+      "t": "2027-01-02T22:00:00-08:00",
+      "sky": 71,
+      "pop": 8,
+      "tempF": 50,
+      "short": "Mostly Cloudy"
+    },
+    {
+      "t": "2027-01-02T23:00:00-08:00",
+      "sky": 71,
+      "pop": 8,
+      "tempF": 50,
+      "short": "Mostly Cloudy"
+    },
+    {
+      "t": "2027-01-03T00:00:00-08:00",
+      "sky": 71,
+      "pop": 8,
+      "tempF": 50,
+      "short": "Mostly Cloudy"
+    },
+    {
+      "t": "2027-01-03T01:00:00-08:00",
+      "sky": 71,
+      "pop": 8,
+      "tempF": 51,
+      "short": "Mostly Cloudy"
+    },
+    {
+      "t": "2027-01-03T02:00:00-08:00",
+      "sky": 71,
+      "pop": 8,
+      "tempF": 51,
+      "short": "Mostly Cloudy"
+    },
+    {
+      "t": "2027-01-03T03:00:00-08:00",
+      "sky": 71,
+      "pop": 8,
+      "tempF": 51,
+      "short": "Mostly Cloudy"
     }
   ]
 }
