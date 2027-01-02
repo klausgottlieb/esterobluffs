@@ -1,64 +1,8 @@
 {
-  "updated": "2027-01-02T06:19:48.197482+00:00",
+  "updated": "2027-01-02T14:29:33.990024+00:00",
   "source": "NWS api.weather.gov",
   "office": "LOX",
   "hours": [
-    {
-      "t": "2027-01-01T22:00:00-08:00",
-      "sky": 67,
-      "pop": 37,
-      "tempF": 47,
-      "short": "Chance Light Rain"
-    },
-    {
-      "t": "2027-01-01T23:00:00-08:00",
-      "sky": 67,
-      "pop": 37,
-      "tempF": 47,
-      "short": "Chance Light Rain"
-    },
-    {
-      "t": "2027-01-02T00:00:00-08:00",
-      "sky": 67,
-      "pop": 37,
-      "tempF": 47,
-      "short": "Chance Light Rain"
-    },
-    {
-      "t": "2027-01-02T01:00:00-08:00",
-      "sky": 67,
-      "pop": 37,
-      "tempF": 49,
-      "short": "Chance Light Rain"
-    },
-    {
-      "t": "2027-01-02T02:00:00-08:00",
-      "sky": 67,
-      "pop": 37,
-      "tempF": 49,
-      "short": "Chance Light Rain"
-    },
-    {
-      "t": "2027-01-02T03:00:00-08:00",
-      "sky": 67,
-      "pop": 37,
-      "tempF": 49,
-      "short": "Chance Light Rain"
-    },
-    {
-      "t": "2027-01-02T04:00:00-08:00",
-      "sky": 62,
-      "pop": 43,
-      "tempF": 49,
-      "short": "Chance Light Rain"
-    },
-    {
-      "t": "2027-01-02T05:00:00-08:00",
-      "sky": 62,
-      "pop": 43,
-      "tempF": 47,
-      "short": "Chance Light Rain"
-    },
     {
       "t": "2027-01-02T06:00:00-08:00",
       "sky": 62,
@@ -422,6 +366,62 @@
       "pop": 26,
       "tempF": 55,
       "short": "Chance Light Rain"
+    },
+    {
+      "t": "2027-01-04T10:00:00-08:00",
+      "sky": 82,
+      "pop": 50,
+      "tempF": 57,
+      "short": "Chance Light Rain"
+    },
+    {
+      "t": "2027-01-04T11:00:00-08:00",
+      "sky": 82,
+      "pop": 50,
+      "tempF": 59,
+      "short": "Chance Light Rain"
+    },
+    {
+      "t": "2027-01-04T12:00:00-08:00",
+      "sky": 82,
+      "pop": 50,
+      "tempF": 60,
+      "short": "Chance Light Rain"
+    },
+    {
+      "t": "2027-01-04T13:00:00-08:00",
+      "sky": 82,
+      "pop": 50,
+      "tempF": 60,
+      "short": "Chance Light Rain"
+    },
+    {
+      "t": "2027-01-04T14:00:00-08:00",
+      "sky": 82,
+      "pop": 50,
+      "tempF": 61,
+      "short": "Chance Light Rain"
+    },
+    {
+      "t": "2027-01-04T15:00:00-08:00",
+      "sky": 82,
+      "pop": 50,
+      "tempF": 61,
+      "short": "Chance Light Rain"
+    },
+    {
+      "t": "2027-01-04T16:00:00-08:00",
+      "sky": 84,
+      "pop": 56,
+      "tempF": 60,
+      "short": "Light Rain Likely"
+    },
+    {
+      "t": "2027-01-04T17:00:00-08:00",
+      "sky": 84,
+      "pop": 56,
+      "tempF": 59,
+      "short": "Light Rain Likely"
     }
   ]
 }
